@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:rosettacode.org)",
+      "WebFetch(domain:www.geeksforgeeks.org)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

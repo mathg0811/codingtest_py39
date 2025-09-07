@@ -1,0 +1,75 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "현재 문제 - 코드 실행",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "main.py",
+                "run",
+                "${fileBasenameNoExtension}"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "when": "resourcePath =~ /problems/.*/solution\\.py$/"
+        },
+        {
+            "label": "현재 문제 - 전체 테스트",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "main.py",
+                "test",
+                "${fileBasenameNoExtension}"
+            ],
+            "group": "test",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "when": "resourcePath =~ /problems/.*/solution\\.py$/"
+        },
+        {
+            "label": "문제 목록 보기",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "main.py",
+                "list"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            }
+        }
+    ]
+}
