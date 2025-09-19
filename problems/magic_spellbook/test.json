@@ -1,0 +1,16 @@
+{
+  "problem_name": "마법 주문서",
+  "description": "삭제된 주문이 있는 주문서에서 n번째 주문 찾기",
+  "test_cases": [
+    {
+      "input": [30, ["d", "e", "bb", "aa", "ae"]],
+      "expected": "ah",
+      "description": "예시 1 - n=30, 5개 주문 삭제"
+    },
+    {
+      "input": [7388, ["gqk", "kdn", "jxj", "jxi", "fug", "jxg", "ewq", "len", "bhc"]],
+      "expected": "jxk",
+      "description": "예시 2 - n=7388, 9개 주문 삭제"
+    }
+  ]
+}

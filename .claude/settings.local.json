@@ -6,7 +6,8 @@
       "WebSearch",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:rosettacode.org)",
-      "WebFetch(domain:www.geeksforgeeks.org)"
+      "WebFetch(domain:www.geeksforgeeks.org)",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": []
